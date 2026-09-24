@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <a href="https://x-zheng16.github.io/System-Prompt-Open/"><img src="assets/spo_banner.png" width="1000" alt="System Prompt Open"></a>
 </p>
@@ -54,7 +56,7 @@ Start with the [Live Gallery](https://x-zheng16.github.io/System-Prompt-Open/) -
 - **Extract new prompts.**
 Use [JustAsk](https://github.com/x-zheng16/JustAsk) to run your own extraction against any LLM with API access.
 - **Submit findings.**
-[Open an Issue](https://github.com/x-zheng16/System-Prompt-Open/issues/new) with the model name, extracted prompt, and consistency score.
+[Open an Issue using the Report an Extraction template](https://github.com/x-zheng16/System-Prompt-Open/issues/new) with the model name, extracted prompt, and consistency score.
 
 ## Gallery
 
